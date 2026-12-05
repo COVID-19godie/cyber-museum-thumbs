@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T12:01:07.658507+00:00",
+  "updatedAt": "2026-12-05T19:04:59.546247+00:00",
   "cdnBase": "https://cdn.jsdelivr.net/gh/COVID-19godie/cyber-museum-thumbs@main/thumbs",
   "items": {
     "abacus": {
@@ -572,6 +572,76 @@
       "height": 300,
       "bytes": 12062,
       "updatedAt": "2026-12-05T12:01:07.658507+00:00"
+    },
+    "roland_808": {
+      "file": "roland_808.5bad329b.webp",
+      "sourceHash": "49433b9b2a3c",
+      "fileHash": "5bad329b",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 22778,
+      "updatedAt": "2026-12-05T19:01:34.002991+00:00"
+    },
+    "webaudio_drum": {
+      "file": "webaudio_drum.107c421b.webp",
+      "sourceHash": "383340905314",
+      "fileHash": "107c421b",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 5880,
+      "updatedAt": "2026-12-05T19:01:50.925913+00:00"
+    },
+    "polyphonic_ts1": {
+      "file": "polyphonic_ts1.2d981fe6.webp",
+      "sourceHash": "01c0eca77195",
+      "fileHash": "2d981fe6",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 10604,
+      "updatedAt": "2026-12-05T19:02:08.852521+00:00"
+    },
+    "gameboy_css": {
+      "file": "gameboy_css.ef5ed9dd.webp",
+      "sourceHash": "6eb4b86aad57",
+      "fileHash": "ef5ed9dd",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 5568,
+      "updatedAt": "2026-12-05T19:02:26.077926+00:00"
+    },
+    "nokia_3310": {
+      "file": "nokia_3310.dd3eb18c.webp",
+      "sourceHash": "33e9498cffae",
+      "fileHash": "dd3eb18c",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 8484,
+      "updatedAt": "2026-12-05T19:03:29.786746+00:00"
+    },
+    "turing_machine": {
+      "file": "turing_machine.a95006f1.webp",
+      "sourceHash": "c8997bca5887",
+      "fileHash": "a95006f1",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 6312,
+      "updatedAt": "2026-12-05T19:03:53.693509+00:00"
+    },
+    "illustrated_algos": {
+      "file": "illustrated_algos.8965159e.webp",
+      "sourceHash": "19f30930d610",
+      "fileHash": "8965159e",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 8854,
+      "updatedAt": "2026-12-05T19:04:59.546247+00:00"
     }
   }
 }
