@@ -1,0 +1,577 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-05T12:01:07.658507+00:00",
+  "cdnBase": "https://cdn.jsdelivr.net/gh/COVID-19godie/cyber-museum-thumbs@main/thumbs",
+  "items": {
+    "abacus": {
+      "file": "abacus.2869fa5e.webp",
+      "sourceHash": "c5077319c944",
+      "fileHash": "2869fa5e",
+      "sourceType": "local_seed",
+      "width": 480,
+      "height": 300,
+      "bytes": 12298,
+      "updatedAt": "2026-12-05T11:10:55.782462+00:00"
+    },
+    "braun_rt20": {
+      "file": "braun_rt20.1c73b28f.webp",
+      "sourceHash": "26242c94e3af",
+      "fileHash": "1c73b28f",
+      "sourceType": "local_seed",
+      "width": 480,
+      "height": 300,
+      "bytes": 16570,
+      "updatedAt": "2026-12-05T11:10:55.782462+00:00"
+    },
+    "gameboy": {
+      "file": "gameboy.12bc0f54.webp",
+      "sourceHash": "169cc42d1d47",
+      "fileHash": "12bc0f54",
+      "sourceType": "local_seed",
+      "width": 480,
+      "height": 300,
+      "bytes": 13890,
+      "updatedAt": "2026-12-05T11:10:55.782462+00:00"
+    },
+    "snick_tv": {
+      "file": "snick_tv.c7022079.webp",
+      "sourceHash": "cab9bba33d61",
+      "fileHash": "c7022079",
+      "sourceType": "local_seed",
+      "width": 480,
+      "height": 300,
+      "bytes": 11802,
+      "updatedAt": "2026-12-05T11:10:55.782462+00:00"
+    },
+    "typewriter": {
+      "file": "typewriter.02d0caec.webp",
+      "sourceHash": "529e58514fc9",
+      "fileHash": "02d0caec",
+      "sourceType": "local_seed",
+      "width": 480,
+      "height": 300,
+      "bytes": 10454,
+      "updatedAt": "2026-12-05T11:10:55.782462+00:00"
+    },
+    "walkman_tpsl2": {
+      "file": "walkman_tpsl2.3966c280.webp",
+      "sourceHash": "43c844a92a49",
+      "fileHash": "3966c280",
+      "sourceType": "local_seed",
+      "width": 480,
+      "height": 300,
+      "bytes": 3162,
+      "updatedAt": "2026-12-05T11:10:55.782462+00:00"
+    },
+    "walkman": {
+      "file": "walkman.88be7c11.webp",
+      "sourceHash": "0040a59c4218",
+      "fileHash": "88be7c11",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 8496,
+      "updatedAt": "2026-12-05T11:29:53.243391+00:00"
+    },
+    "react_cassette": {
+      "file": "react_cassette.f2a7b6d6.webp",
+      "sourceHash": "046c88c5097d",
+      "fileHash": "f2a7b6d6",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 4546,
+      "updatedAt": "2026-12-05T11:30:48.651966+00:00"
+    },
+    "webamp": {
+      "file": "webamp.535148db.webp",
+      "sourceHash": "e2e8e44b57ef",
+      "fileHash": "535148db",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 8138,
+      "updatedAt": "2026-12-05T11:31:12.602032+00:00"
+    },
+    "viktor_synth": {
+      "file": "viktor_synth.bf826ebe.webp",
+      "sourceHash": "892f189fe8fd",
+      "fileHash": "bf826ebe",
+      "sourceType": "og_image",
+      "width": 480,
+      "height": 300,
+      "bytes": 18940,
+      "updatedAt": "2026-12-05T11:33:41.042761+00:00"
+    },
+    "fm_synth": {
+      "file": "fm_synth.a2b553d4.webp",
+      "sourceHash": "205059e1db8f",
+      "fileHash": "a2b553d4",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 9954,
+      "updatedAt": "2026-12-05T11:36:08.034246+00:00"
+    },
+    "lexon_tykho": {
+      "file": "lexon_tykho.ae6a67fe.webp",
+      "sourceHash": "e75185d295f3",
+      "fileHash": "ae6a67fe",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 12130,
+      "updatedAt": "2026-12-05T11:36:23.754219+00:00"
+    },
+    "webaudio_synth": {
+      "file": "webaudio_synth.3a17116a.webp",
+      "sourceHash": "a2f1dcfaeeb2",
+      "fileHash": "3a17116a",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 10688,
+      "updatedAt": "2026-12-05T11:36:41.958622+00:00"
+    },
+    "web_synth_3osc": {
+      "file": "web_synth_3osc.6abeece7.webp",
+      "sourceHash": "8091b78e6a50",
+      "fileHash": "6abeece7",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 9048,
+      "updatedAt": "2026-12-05T11:37:12.420615+00:00"
+    },
+    "modular_web_synth": {
+      "file": "modular_web_synth.f61e006e.webp",
+      "sourceHash": "f83a4837f081",
+      "fileHash": "f61e006e",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 12300,
+      "updatedAt": "2026-12-05T11:38:18.983156+00:00"
+    },
+    "synthwave_studio": {
+      "file": "synthwave_studio.f08b0cb5.webp",
+      "sourceHash": "49605d6f44fc",
+      "fileHash": "f08b0cb5",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 13708,
+      "updatedAt": "2026-12-05T11:39:12.798354+00:00"
+    },
+    "modular_netlify": {
+      "file": "modular_netlify.3f2ba23b.webp",
+      "sourceHash": "717a28a36350",
+      "fileHash": "3f2ba23b",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 7536,
+      "updatedAt": "2026-12-05T11:40:25.093200+00:00"
+    },
+    "js_piano": {
+      "file": "js_piano.ad9ec759.webp",
+      "sourceHash": "19f47b93b88a",
+      "fileHash": "ad9ec759",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 6836,
+      "updatedAt": "2026-12-05T11:40:44.320673+00:00"
+    },
+    "etch_a_sketch": {
+      "file": "etch_a_sketch.0ce62e92.webp",
+      "sourceHash": "9a4f6852b1c8",
+      "fileHash": "0ce62e92",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 8420,
+      "updatedAt": "2026-12-05T11:41:33.638395+00:00"
+    },
+    "javatari": {
+      "file": "javatari.910d5be2.webp",
+      "sourceHash": "138bf79ff9db",
+      "fileHash": "910d5be2",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 6010,
+      "updatedAt": "2026-12-05T11:41:46.984131+00:00"
+    },
+    "jsnes": {
+      "file": "jsnes.1593f8da.webp",
+      "sourceHash": "2a9ec2058eaa",
+      "fileHash": "1593f8da",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 4004,
+      "updatedAt": "2026-12-05T11:42:08.096924+00:00"
+    },
+    "nestation": {
+      "file": "nestation.7430c594.webp",
+      "sourceHash": "5f294b990db4",
+      "fileHash": "7430c594",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 8764,
+      "updatedAt": "2026-12-05T11:42:24.786674+00:00"
+    },
+    "js7800": {
+      "file": "js7800.3ce20d87.webp",
+      "sourceHash": "b66312f26653",
+      "fileHash": "3ce20d87",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 12508,
+      "updatedAt": "2026-12-05T11:42:41.490817+00:00"
+    },
+    "jssms": {
+      "file": "jssms.ed3aa40c.webp",
+      "sourceHash": "5b62a7c508e4",
+      "fileHash": "ed3aa40c",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 6604,
+      "updatedAt": "2026-12-05T11:43:08.284843+00:00"
+    },
+    "xnes": {
+      "file": "xnes.ab483aef.webp",
+      "sourceHash": "884476747f64",
+      "fileHash": "ab483aef",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 5132,
+      "updatedAt": "2026-12-05T11:44:10.484369+00:00"
+    },
+    "psx_enge": {
+      "file": "psx_enge.e594aefb.webp",
+      "sourceHash": "0aaeba905252",
+      "fileHash": "e594aefb",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 8116,
+      "updatedAt": "2026-12-05T11:44:28.961670+00:00"
+    },
+    "n64wasm": {
+      "file": "n64wasm.f4981e6b.webp",
+      "sourceHash": "bbcd50674ed8",
+      "fileHash": "f4981e6b",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 7840,
+      "updatedAt": "2026-12-05T11:45:17.030573+00:00"
+    },
+    "nokia_snake_web": {
+      "file": "nokia_snake_web.aba2781b.webp",
+      "sourceHash": "23a73ec5a0dd",
+      "fileHash": "aba2781b",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 9982,
+      "updatedAt": "2026-12-05T11:45:39.572598+00:00"
+    },
+    "gbajs": {
+      "file": "gbajs.1ce88d96.webp",
+      "sourceHash": "91b66d363224",
+      "fileHash": "1ce88d96",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 8482,
+      "updatedAt": "2026-12-05T11:45:57.644687+00:00"
+    },
+    "nds_desmond": {
+      "file": "nds_desmond.09cf627f.webp",
+      "sourceHash": "366a6a469a79",
+      "fileHash": "09cf627f",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 5116,
+      "updatedAt": "2026-12-05T11:46:23.963092+00:00"
+    },
+    "switch_css": {
+      "file": "switch_css.3244465a.webp",
+      "sourceHash": "bfeafa780fe2",
+      "fileHash": "3244465a",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 3838,
+      "updatedAt": "2026-12-05T11:46:41.919650+00:00"
+    },
+    "pdp11_panel": {
+      "file": "pdp11_panel.c6fbd959.webp",
+      "sourceHash": "57687c81f961",
+      "fileHash": "c6fbd959",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 9172,
+      "updatedAt": "2026-12-05T11:46:59.755489+00:00"
+    },
+    "pdp11_unix": {
+      "file": "pdp11_unix.fd06e448.webp",
+      "sourceHash": "6fe62cc17c2c",
+      "fileHash": "fd06e448",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 8196,
+      "updatedAt": "2026-12-05T11:47:20.983509+00:00"
+    },
+    "altair_8800": {
+      "file": "altair_8800.a688ec37.webp",
+      "sourceHash": "a0e56c722a24",
+      "fileHash": "a688ec37",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 11612,
+      "updatedAt": "2026-12-05T11:47:40.165584+00:00"
+    },
+    "altair_s2js": {
+      "file": "altair_s2js.a096af6b.webp",
+      "sourceHash": "fe02adb224ca",
+      "fileHash": "a096af6b",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 14580,
+      "updatedAt": "2026-12-05T11:48:04.772122+00:00"
+    },
+    "apple_1": {
+      "file": "apple_1.79ccd12a.webp",
+      "sourceHash": "e753b7106ad8",
+      "fileHash": "79ccd12a",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 20430,
+      "updatedAt": "2026-12-05T11:48:26.488821+00:00"
+    },
+    "apple_ii": {
+      "file": "apple_ii.ddfa39f4.webp",
+      "sourceHash": "492ba6349574",
+      "fileHash": "ddfa39f4",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 5836,
+      "updatedAt": "2026-12-05T11:48:47.568788+00:00"
+    },
+    "bbc_micro": {
+      "file": "bbc_micro.1bc31d37.webp",
+      "sourceHash": "5c01ed9ae4e1",
+      "fileHash": "1bc31d37",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 5378,
+      "updatedAt": "2026-12-05T11:49:06.974182+00:00"
+    },
+    "pcjs_museum": {
+      "file": "pcjs_museum.24073637.webp",
+      "sourceHash": "06016e4bc542",
+      "fileHash": "24073637",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 19148,
+      "updatedAt": "2026-12-05T11:49:32.520106+00:00"
+    },
+    "c64_jsc64": {
+      "file": "c64_jsc64.e86d85cd.webp",
+      "sourceHash": "bf0430d0fac4",
+      "fileHash": "e86d85cd",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 15198,
+      "updatedAt": "2026-12-05T11:49:45.869385+00:00"
+    },
+    "zx_spectrum": {
+      "file": "zx_spectrum.25ce380b.webp",
+      "sourceHash": "1ea65bedce8b",
+      "fileHash": "25ce380b",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 3234,
+      "updatedAt": "2026-12-05T11:50:02.662607+00:00"
+    },
+    "macintosh": {
+      "file": "macintosh.0e22c621.webp",
+      "sourceHash": "fdb8d8633eb5",
+      "fileHash": "0e22c621",
+      "sourceType": "og_image",
+      "width": 480,
+      "height": 300,
+      "bytes": 19734,
+      "updatedAt": "2026-12-05T11:51:31.165290+00:00"
+    },
+    "minivmac": {
+      "file": "minivmac.f607f0de.webp",
+      "sourceHash": "107badf4dc63",
+      "fileHash": "f607f0de",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 6008,
+      "updatedAt": "2026-12-05T11:51:44.505508+00:00"
+    },
+    "amstrad_cpc": {
+      "file": "amstrad_cpc.add90161.webp",
+      "sourceHash": "287a1982ed72",
+      "fileHash": "add90161",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 7800,
+      "updatedAt": "2026-12-05T11:52:07.939366+00:00"
+    },
+    "basiliskii": {
+      "file": "basiliskii.3c6d7618.webp",
+      "sourceHash": "4aa6f10ef256",
+      "fileHash": "3c6d7618",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 3912,
+      "updatedAt": "2026-12-05T11:52:31.520604+00:00"
+    },
+    "v86_emu": {
+      "file": "v86_emu.3cdde7b1.webp",
+      "sourceHash": "1ce4efbb9ea0",
+      "fileHash": "3cdde7b1",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 32922,
+      "updatedAt": "2026-12-05T11:52:56.023473+00:00"
+    },
+    "halfix_x86": {
+      "file": "halfix_x86.36296af9.webp",
+      "sourceHash": "606560a10d6c",
+      "fileHash": "36296af9",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 10424,
+      "updatedAt": "2026-12-05T11:53:24.441312+00:00"
+    },
+    "js_dos": {
+      "file": "js_dos.47852415.webp",
+      "sourceHash": "5865b54cb45b",
+      "fileHash": "47852415",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 11888,
+      "updatedAt": "2026-12-05T11:54:00.648658+00:00"
+    },
+    "jslinux": {
+      "file": "jslinux.9095aa8b.webp",
+      "sourceHash": "092fca2f2fca",
+      "fileHash": "9095aa8b",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 9594,
+      "updatedAt": "2026-12-05T11:54:19.655511+00:00"
+    },
+    "win98": {
+      "file": "win98.bdcd9bec.webp",
+      "sourceHash": "2bfc9ea47f5c",
+      "fileHash": "bdcd9bec",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 9874,
+      "updatedAt": "2026-12-05T11:54:43.759252+00:00"
+    },
+    "winxp": {
+      "file": "winxp.e8cd590e.webp",
+      "sourceHash": "284a4aa593c7",
+      "fileHash": "e8cd590e",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 20930,
+      "updatedAt": "2026-12-05T11:55:54.041611+00:00"
+    },
+    "cryptii_enigma": {
+      "file": "cryptii_enigma.3df50aa6.webp",
+      "sourceHash": "a92fe5ec23d0",
+      "fileHash": "3df50aa6",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 7354,
+      "updatedAt": "2026-12-05T11:56:10.553312+00:00"
+    },
+    "flip_clock": {
+      "file": "flip_clock.ab56a95e.webp",
+      "sourceHash": "6d82dec3c7be",
+      "fileHash": "ab56a95e",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 8404,
+      "updatedAt": "2026-12-05T11:56:44.704493+00:00"
+    },
+    "oscilloscope": {
+      "file": "oscilloscope.4ff97c80.webp",
+      "sourceHash": "56163557ca9b",
+      "fileHash": "4ff97c80",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 5504,
+      "updatedAt": "2026-12-05T11:57:01.822931+00:00"
+    },
+    "iztro_astrolabe": {
+      "file": "iztro_astrolabe.50398b08.webp",
+      "sourceHash": "cb00fc5bf1c5",
+      "fileHash": "50398b08",
+      "sourceType": "og_image",
+      "width": 480,
+      "height": 300,
+      "bytes": 13708,
+      "updatedAt": "2026-12-05T11:59:25.801848+00:00"
+    },
+    "abacus_online": {
+      "file": "abacus_online.619d5831.webp",
+      "sourceHash": "8d0a55619582",
+      "fileHash": "619d5831",
+      "sourceType": "github_og",
+      "width": 480,
+      "height": 300,
+      "bytes": 9196,
+      "updatedAt": "2026-12-05T12:00:36.514097+00:00"
+    },
+    "turing_online": {
+      "file": "turing_online.772a1545.webp",
+      "sourceHash": "4bf09302b88b",
+      "fileHash": "772a1545",
+      "sourceType": "playwright_screenshot",
+      "width": 480,
+      "height": 300,
+      "bytes": 12062,
+      "updatedAt": "2026-12-05T12:01:07.658507+00:00"
+    }
+  }
+}
